@@ -1,0 +1,3 @@
+streamlit
+osmnx
+streamlit-folium
